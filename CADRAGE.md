@@ -93,3 +93,7 @@ Liens de paiement créés avec l'accord d'Ingrid, utilisés par le nouveau site 
 - 4 décembre 2026 : nouveau portrait d'Ingrid et Ella, éclats repositionnés. Stripe : 3 liens de paiement (voir section 7).
 - 4 décembre 2026 : domaine souvenirsecole.fr ajouté dans le cPanel o2switch (malgré un message d'erreur XID zebn83) et site déposé dans le dossier `souvenirsecole.fr`. Partie A de `MISE-EN-LIGNE.md` faite.
 - Décision d'Ingrid : on attend ses photos (grande photo du haut, 4 pages du livre) avant de basculer le DNS chez IONOS. Prochaine étape : intégrer les photos, mettre à jour le dossier sur o2switch, puis partie B.
+
+## 9. Retouches à faire avec l'intégration des photos
+
+- Titre « Ce que vous allez trouver dans ce livre » : passe à la ligne sur ordinateur, car le bloc `.intro` est limité à 760 px. Élargir pour qu'il tienne sur une ligne (vérifier aussi les autres titres).
