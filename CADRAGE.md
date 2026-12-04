@@ -79,4 +79,5 @@ Langue : français. Toujours des tirets simples (-), jamais de tirets cadratins.
 
 - 4 décembre 2026 : maquette de la page d'accueil validée (planche, artboard « Site - page d'accueil »). Ordre : menu, ouverture avec photo, bandeau, « Hello, je suis Ingrid », intérieur du livre, 3 versions, avis, FAQ, pied de page.
 - Reste à fournir par Ingrid : photos (Ella et elle, portrait détouré, 4 pages du livre), délai de fabrication, avis de parents.
+- 4 décembre 2026 : visuels du media kit intégrés (Hello, portrait détouré, livre, éclats, cœurs). Formats en cartes pastel. CGV complétées (téléphone Casorí, livraison max 5 semaines, lien PDF 7 jours, MCP Médiation).
 - 4 décembre 2026 : site codé dans `site/` (archive `souvenirsecole-site.zip` via `./construire.sh`). Polices gratuites proches (Pacifico, Poppins, Caveat, Montserrat). Photos et décors provisoires à remplacer en gardant les mêmes noms de fichiers dans `site/assets/img/`. Délai annoncé : 3 à 4 semaines avant expédition. Section avis masquée tant qu'il n'y a pas de vrais avis.

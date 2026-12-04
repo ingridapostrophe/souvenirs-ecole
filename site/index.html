@@ -65,9 +65,8 @@
         <p class="petit nuit">Livre A4 dès 22,90 € - PDF à 9,90 €, envoyé par e-mail après le paiement</p>
       </div>
       <div class="visuel">
-        <img class="eclat" src="assets/img/eclat.png" alt="" width="180" height="140">
+        <img class="coeurs" src="assets/img/coeurs.png" alt="" width="123" height="186">
         <img class="photo" src="assets/img/accueil-ingrid-ella.jpg" alt="Ella et sa maman Ingrid feuillettent le livre Mes souvenirs d'école" width="920" height="1040">
-        <img class="points" src="assets/img/points.png" alt="" width="240" height="120">
       </div>
     </div>
   </section>
@@ -83,13 +82,11 @@
   <section class="section" id="ingrid">
     <div class="wrap cols">
       <div class="portrait">
-        <img src="assets/img/portrait-ingrid-ella.jpg" alt="Ingrid, créatrice du livre, avec sa fille Ella" width="800" height="880" loading="lazy">
+        <img class="eclat" src="assets/img/eclat.png" alt="" width="437" height="222" loading="lazy">
+        <img class="photo" src="assets/img/portrait-ingrid-ella.png" alt="Ingrid, créatrice du livre, avec sa fille Ella dans les bras" width="385" height="688" loading="lazy">
       </div>
       <div class="pile">
-        <div class="hello-titre">
-          <h2 class="hello"><img src="assets/img/hello.png" alt="Hello" width="520" height="260"></h2>
-          <p class="je-suis">Je suis Ingrid</p>
-        </div>
+        <h2 class="hello"><img src="assets/img/hello-je-suis-ingrid.png" alt="Hello, je suis Ingrid" width="1020" height="737"></h2>
         <p>Maman solo trentenaire, je partage mon quotidien plein d'amour et de rires avec ma petite Ella, ici à Perpignan.</p>
         <p>Ce livre est né dans mon salon, entre les câlins avec ma fille et mes idées du soir. Je l'ai imaginé comme je rêvais d'en trouver un : doux, simple et chargé d'émotion. Un support pour discuter, pour ritualiser la rentrée, et pour garder une trace de ces années qui passent à toute vitesse.</p>
         <p class="note">Merci de soutenir ce petit projet fait avec beaucoup de cœur !</p>
@@ -130,28 +127,35 @@
 
   <section class="section" id="formats">
     <div class="wrap">
-      <div class="intro pile">
-        <h2 class="h2">3 versions, pour tous les styles</h2>
-        <p class="nuit">Les livres sont fabriqués à la commande, en petite série. Comptez 3 à 4 semaines avant l'expédition.</p>
+      <div class="intro-livre">
+        <div class="pile">
+          <h2 class="h2">3 versions, pour tous les styles</h2>
+          <p class="nuit">Les livres sont fabriqués à la commande, en petite série. Comptez 3 à 4 semaines avant l'expédition.</p>
+        </div>
+        <div class="livre">
+          <img class="eclat-jaune" src="assets/img/eclat-jaune.png" alt="" width="194" height="123" loading="lazy">
+          <img src="assets/img/livre.png" alt="Le livre Mes souvenirs d'école" width="381" height="285" loading="lazy">
+          <p class="note">Réalisé 100 % avec amour !</p>
+        </div>
       </div>
       <!-- LIENS DE PAIEMENT : remplacer les href par les liens Stripe définitifs (un par format).
            En attendant : les livres pointent vers le lien Stripe actuel, le PDF vers l'e-mail. -->
       <div class="grille">
-        <article class="format">
+        <article class="format format--lilas">
           <h3>Livre A4 rigide</h3>
           <p class="prix">29,90 €</p>
           <p>Couverture livre, finition mate. Parfait pour offrir ou conserver longtemps.</p>
           <p class="petit">+ 4,95 € de livraison Mondial Relay</p>
           <a class="btn btn--nuit" href="https://buy.stripe.com/4gMeVddkS6IM31UblZbMQ00">Je le commande</a>
         </article>
-        <article class="format">
+        <article class="format format--peche">
           <h3>Livre A4 souple</h3>
           <p class="prix">22,90 €</p>
           <p>Dos carré collé, couverture souple à la finition mate. Léger et facile à ranger.</p>
           <p class="petit">+ 4,95 € de livraison Mondial Relay</p>
           <a class="btn btn--nuit" href="https://buy.stripe.com/4gMeVddkS6IM31UblZbMQ00">Je le commande</a>
         </article>
-        <article class="format">
+        <article class="format format--menthe">
           <h3>PDF à imprimer</h3>
           <p class="prix">9,90 €</p>
           <p>À imprimer chez vous et ranger dans un classeur, ou à faire imprimer.</p>
