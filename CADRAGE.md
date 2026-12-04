@@ -98,3 +98,11 @@ Liens de paiement créés avec l'accord d'Ingrid, utilisés par le nouveau site 
 
 - Titre « Ce que vous allez trouver dans ce livre » : passe à la ligne sur ordinateur, car le bloc `.intro` est limité à 760 px. Élargir pour qu'il tienne sur une ligne (vérifier aussi les autres titres).
 - Ponctuation française : les « : », « ! », « ? », « ; » se retrouvent seuls en début de ligne (ex. l'accroche de l'ouverture). Remplacer l'espace qui les précède par une espace insécable, sur tout le site (accueil et pages légales).
+
+## 10. Question ouverte : mode d'expédition (soulevée par Ingrid le 4 décembre 2026)
+
+- Aujourd'hui : livres reçus chez Ingrid puis renvoyés en Mondial Relay. Intéressant seulement en commande groupée ; une commande individuelle à l'imprimeur coûte cher (dernière fois : environ 40 € dépensés pour 60 € encaissés, à vérifier).
+- Piste d'Ingrid : pour chaque vente, passer une commande individuelle chez l'imprimeur, livrée directement chez le client, frais de port refacturés. Ingrid ne gère plus l'emballage.
+- Piste mixte à étudier : commande groupée pour les précommandes de juin-juillet, envoi direct le reste de l'année.
+- Infos à obtenir avant de décider : nom de l'imprimeur, prix unitaire rigide et souple à l'unité, frais de port à domicile, délai de fabrication et de livraison, colis neutre ou non (facture, logo de l'imprimeur).
+- Si on change : liens Stripe (adresse à domicile, plus de champ Mondial Relay, nouveaux frais de port), CGV, FAQ, textes du site, délai annoncé.
