@@ -127,3 +127,9 @@ Ne pas se précipiter sur les idées. Dans l'ordre :
 1. **Le modèle économique**, viable et fonctionnel : prix Lulu actualisés par Ingrid, comparaison « bouton Lulu » (Lulu gère tout) contre « garder la main » (Stripe + commande automatique ou groupée), tarif dégressif pour 2, 3 ou 4 livres.
 2. **Le site** : qu'on le trouve (référencement), qu'il donne toutes les infos et qu'il fonctionne (paiement, livraison, PDF).
 3. **La communication** : Pinterest, Instagram, journal, imprimables, influence.
+
+## 12. Photos d'Ella (décision d'Ingrid, 4 décembre 2026)
+
+- Ella a grandi : Ingrid ne veut pas montrer son visage en grand. Pas de photo où on la reconnaît facilement, pas de photomontage truqué.
+- Le portrait du parc (Ella petite) reste dans la section « Hello, je suis Ingrid ».
+- Grande photo du haut et autres visuels : plutôt les mains d'Ella dans le livre, Ella de dos ou de profil, Ingrid avec le livre, ou le livre seul en mise en scène. Ingrid réfléchit et fera les photos.
