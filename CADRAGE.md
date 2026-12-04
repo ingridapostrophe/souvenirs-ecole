@@ -58,7 +58,7 @@ Langue : français. Toujours des tirets simples (-), jamais de tirets cadratins.
 - [ ] Nom du compte Instagram (et Pinterest).
 - [ ] Délai de fabrication et de livraison à annoncer (à voir avec l'imprimeur).
 - [ ] Les prix restent-ils les mêmes ? Que coûte la livraison ?
-- [ ] Choix de la piste d'univers (A « Cahier d'écolier » ou B « Boîte de crayons »).
+- [x] Univers validé : piste D, voir `IDENTITE.md`.
 - [ ] Liste des parents à qui demander un avis.
 
 ## 6. Hébergement et e-mails (décidé le 4 décembre 2026)

@@ -7,6 +7,7 @@ Contexte du projet pour Claude Code. Langue de travail : français. Toujours des
 - **Mes souvenirs d'école** (souvenirsecole.fr) : livre à remplir au fil de la scolarité, créé par Ingrid Andriessens à Perpignan. Voir `CADRAGE.md` pour le produit, les prix, les décisions et les points ouverts.
 - Projet frère : **Casorí** (dépôt `ingridapostrophe/Casori`), dont on reprend la méthode (site, Stripe, Instagram, Pinterest, Metricool).
 - Contact : contact@souvenirsecole.fr
+- Identité visuelle validée : `IDENTITE.md` (à respecter dans tout contenu).
 
 ## Façon de travailler avec Ingrid (reprise de Casorí)
 
