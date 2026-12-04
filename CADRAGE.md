@@ -67,13 +67,22 @@ Langue : français. Toujours des tirets simples (-), jamais de tirets cadratins.
 - Le site sera hébergé chez **o2switch**, à côté de Casorí (domaine supplémentaire dans cPanel).
 - Les e-mails de contact@souvenirsecole.fr sont redirigés vers l'adresse perso d'Ingrid, via IONOS. Pour ne pas les couper : on garde les DNS chez IONOS et on change seulement l'enregistrement A (et www) vers l'IP d'o2switch. On ne touche pas aux enregistrements MX.
 
-## 7. État du Stripe « Mes souvenirs d'école » (relevé le 4 décembre 2026)
+## 7. Stripe « Mes souvenirs d'école » (mis à jour le 4 décembre 2026)
 
-- Un seul lien de paiement actif (celui du site Canva). Aucune vente enregistrée pour l'instant.
-- Frais de port 4,95 € et adresse de livraison obligatoires pour tous, y compris pour le PDF : à séparer (un lien pour le PDF, un pour les livres).
-- Champ obligatoire « Nom du point Mondial Relay désiré » en texte libre.
-- CGV non demandées avant paiement et pas de facture automatique : à activer, comme sur Casorí.
-- Calcul automatique de la TVA activé : à vérifier, Ingrid étant en franchise de TVA (art. 293 B du CGI).
+Liens de paiement créés avec l'accord d'Ingrid, utilisés par le nouveau site :
+
+| Format | Lien | Contenu |
+|---|---|---|
+| Livre rigide | https://buy.stripe.com/14AdR92GegjmcCu75JbMQ01 | Rigide (1 à 10), livre souple proposé en option |
+| Livre souple | https://buy.stripe.com/eVq9ATft00ko7iadu7bMQ02 | Souple (1 à 10), livre rigide proposé en option |
+| PDF | https://buy.stripe.com/8x24gzgx41os5a261FbMQ03 | Nom et e-mail seulement, sans livraison |
+
+- Livres : livraison Mondial Relay 4,95 € par commande, adresse en France, téléphone, champ « Nom du point Mondial Relay désiré », message final avec le délai de 3 à 4 semaines.
+- PDF : message final annonçant l'e-mail avec le lien (envoi automatique à construire).
+- TVA automatique désactivée partout (franchise art. 293 B du CGI), y compris sur l'ancien lien.
+- Choix d'Ingrid : pas de codes promo, pas de facture automatique.
+- Ancien lien (site Canva) : https://buy.stripe.com/4gMeVddkS6IM31UblZbMQ00, à désactiver après la mise en ligne du nouveau site.
+- À faire au lancement : renseigner l'URL des CGV dans les réglages publics de Stripe, puis activer la case « J'accepte les CGV » sur les 3 liens.
 
 ## 8. Avancement
 
