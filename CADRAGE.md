@@ -50,14 +50,27 @@ Langue : français. Toujours des tirets simples (-), jamais de tirets cadratins.
 - Second temps : la **fin d'année scolaire** (juin), avec la photo de classe et le bilan de l'année.
 - Comme il n'y a pas de stock, la saison de la rentrée se prépare avec des **précommandes** dès juin-juillet.
 - De décembre à mai : on construit le site, l'univers, les premiers contenus et les avis, pour arriver prêts.
+- Calendrier validé par Ingrid le 4 décembre 2026.
 
 ## 5. À décider
 
 - [ ] Nouveau nom de marque, ou seulement une signature visuelle sur « Mes souvenirs d'école » ?
 - [ ] Nom du compte Instagram (et Pinterest).
 - [ ] Délai de fabrication et de livraison à annoncer (à voir avec l'imprimeur).
-- [ ] Formule IONOS (pour vérifier PHP et l'envoi d'e-mails).
 - [ ] Les prix restent-ils les mêmes ? Que coûte la livraison ?
-- [ ] Accès au Stripe « souvenirs » dans le connecteur.
-- [ ] Captures de jardin.secret.papeterie et ce qui plaît dedans.
+- [ ] Choix de la piste d'univers (A « Cahier d'écolier » ou B « Boîte de crayons »).
 - [ ] Liste des parents à qui demander un avis.
+
+## 6. Hébergement et e-mails (décidé le 4 décembre 2026)
+
+- Le domaine souvenirsecole.fr reste enregistré chez **IONOS** (ne jamais le supprimer).
+- Le site sera hébergé chez **o2switch**, à côté de Casorí (domaine supplémentaire dans cPanel).
+- Les e-mails de contact@souvenirsecole.fr sont redirigés vers l'adresse perso d'Ingrid, via IONOS. Pour ne pas les couper : on garde les DNS chez IONOS et on change seulement l'enregistrement A (et www) vers l'IP d'o2switch. On ne touche pas aux enregistrements MX.
+
+## 7. État du Stripe « Mes souvenirs d'école » (relevé le 4 décembre 2026)
+
+- Un seul lien de paiement actif (celui du site Canva). Aucune vente enregistrée pour l'instant.
+- Frais de port 4,95 € et adresse de livraison obligatoires pour tous, y compris pour le PDF : à séparer (un lien pour le PDF, un pour les livres).
+- Champ obligatoire « Nom du point Mondial Relay désiré » en texte libre.
+- CGV non demandées avant paiement et pas de facture automatique : à activer, comme sur Casorí.
+- Calcul automatique de la TVA activé : à vérifier, Ingrid étant en franchise de TVA (art. 293 B du CGI).
