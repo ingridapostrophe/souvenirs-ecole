@@ -70,3 +70,15 @@ Ces expressions sont des pistes. Les vrais volumes se vérifient après le lance
 - Tableau de bord et points automatiques (hebdomadaires, mensuels) comme pour Casorí : oui.
 - Etsy : oui, mais plus tard. (À noter : Etsy accepte les articles « fabriqués sur commande » avec un délai de préparation, donc sans stock. À vérifier au moment venu.)
 - Pas de contact presse. Une influenceuse de Perpignan avait été contactée : elle demande un budget, pas seulement le produit. Rendez-vous annulé de son côté. Stratégie influence à réfléchir plus tard (piste : micro-influenceuses rémunérées à la commission, avec un lien de paiement Stripe propre à chacune pour suivre les ventes).
+- Espaces validés dans le principe : le journal (articles) et les imprimables gratuits, puis « Feuilleter le livre ». À construire APRÈS le lancement.
+- Avis : pas d'avis pré-écrits. Ingrid demande à Alicia, Stéphanie et Julien (clients de son entourage) d'écrire avec leurs mots, à partir de questions guides.
+
+## 9. Ordre de travail décidé par Ingrid
+
+Ne pas aller trop vite : le référencement est une porte d'entrée importante, il doit être juste dès le lancement.
+
+1. Valider les mots-clés visés.
+2. Réécrire tous les textes du site en fonction (proposition comparée à l'existant, validée par Ingrid).
+3. Intégrer les photos, les retouches (section 9 de CADRAGE.md) et les textes validés.
+4. Mettre le site en ligne et vérifier que tout fonctionne.
+5. Ensuite seulement : Pinterest (et son contenu), puis le journal et les imprimables.
