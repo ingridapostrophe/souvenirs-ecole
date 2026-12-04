@@ -90,3 +90,6 @@ Liens de paiement créés avec l'accord d'Ingrid, utilisés par le nouveau site 
 - Reste à fournir par Ingrid : photos (Ella et elle, portrait détouré, 4 pages du livre), délai de fabrication, avis de parents.
 - 4 décembre 2026 : visuels du media kit intégrés (Hello, portrait détouré, livre, éclats, cœurs). Formats en cartes pastel. CGV complétées (téléphone Casorí, livraison max 5 semaines, lien PDF 7 jours, MCP Médiation).
 - 4 décembre 2026 : site codé dans `site/` (archive `souvenirsecole-site.zip` via `./construire.sh`). Polices gratuites proches (Pacifico, Poppins, Caveat, Montserrat). Photos et décors provisoires à remplacer en gardant les mêmes noms de fichiers dans `site/assets/img/`. Délai annoncé : 3 à 4 semaines avant expédition. Section avis masquée tant qu'il n'y a pas de vrais avis.
+- 4 décembre 2026 : nouveau portrait d'Ingrid et Ella, éclats repositionnés. Stripe : 3 liens de paiement (voir section 7).
+- 4 décembre 2026 : domaine souvenirsecole.fr ajouté dans le cPanel o2switch (malgré un message d'erreur XID zebn83) et site déposé dans le dossier `souvenirsecole.fr`. Partie A de `MISE-EN-LIGNE.md` faite.
+- Décision d'Ingrid : on attend ses photos (grande photo du haut, 4 pages du livre) avant de basculer le DNS chez IONOS. Prochaine étape : intégrer les photos, mettre à jour le dossier sur o2switch, puis partie B.

@@ -21,7 +21,7 @@ Contexte du projet pour Claude Code. Langue de travail : français. Toujours des
 
 ## Technique
 
-- Domaine souvenirsecole.fr enregistré chez IONOS (domaine seul, pas d'hébergement). Hébergement à décider.
+- Domaine souvenirsecole.fr enregistré chez IONOS (domaine seul, e-mails redirigés : ne pas toucher aux MX). Site hébergé chez o2switch (même compte que Casorí), dossier `souvenirsecole.fr`. Étapes : `MISE-EN-LIGNE.md`.
 - Site actuel : fait sur Canva (design « Mes souvenirs d'école », 4 pages), à remplacer.
 - Règles de code reprises de Casorí : CSS séparé du HTML, chemins relatifs, polices auto-hébergées en WOFF2, livraison en archive .zip.
 - Stripe : même compte que Casorí, environnement dédié aux souvenirs (accès connecteur à mettre en place).
