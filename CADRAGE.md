@@ -74,3 +74,8 @@ Langue : français. Toujours des tirets simples (-), jamais de tirets cadratins.
 - Champ obligatoire « Nom du point Mondial Relay désiré » en texte libre.
 - CGV non demandées avant paiement et pas de facture automatique : à activer, comme sur Casorí.
 - Calcul automatique de la TVA activé : à vérifier, Ingrid étant en franchise de TVA (art. 293 B du CGI).
+
+## 8. Avancement
+
+- 4 décembre 2026 : maquette de la page d'accueil validée (planche, artboard « Site - page d'accueil »). Ordre : menu, ouverture avec photo, bandeau, « Hello, je suis Ingrid », intérieur du livre, 3 versions, avis, FAQ, pied de page.
+- Reste à fournir par Ingrid : photos (Ella et elle, portrait détouré, 4 pages du livre), délai de fabrication, avis de parents.
