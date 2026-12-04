@@ -62,3 +62,11 @@ Ces expressions sont des pistes. Les vrais volumes se vérifient après le lance
 2. Une page à part pour le PDF, ça te va ?
 3. Veux-tu vendre aussi sur Etsy, où beaucoup de parents cherchent ce type de produit ? (À réfléchir : frais, gestion de deux boutiques.)
 4. As-tu des contacts presse ou de comptes de mamans à Perpignan ?
+
+## 8. Réponses d'Ingrid (4 décembre 2026)
+
+- Articles : OK pour relire, voire écrire, un article par mois.
+- Pas de page à part pour le PDF. Mais d'accord sur le fond : pas assez de pages ni de contenu pour Google. Il faut un ou plusieurs « espaces » de contenu, à réfléchir.
+- Tableau de bord et points automatiques (hebdomadaires, mensuels) comme pour Casorí : oui.
+- Etsy : oui, mais plus tard. (À noter : Etsy accepte les articles « fabriqués sur commande » avec un délai de préparation, donc sans stock. À vérifier au moment venu.)
+- Pas de contact presse. Une influenceuse de Perpignan avait été contactée : elle demande un budget, pas seulement le produit. Rendez-vous annulé de son côté. Stratégie influence à réfléchir plus tard (piste : micro-influenceuses rémunérées à la commission, avec un lien de paiement Stripe propre à chacune pour suivre les ventes).
