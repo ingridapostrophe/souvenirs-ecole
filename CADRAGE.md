@@ -97,3 +97,4 @@ Liens de paiement créés avec l'accord d'Ingrid, utilisés par le nouveau site 
 ## 9. Retouches à faire avec l'intégration des photos
 
 - Titre « Ce que vous allez trouver dans ce livre » : passe à la ligne sur ordinateur, car le bloc `.intro` est limité à 760 px. Élargir pour qu'il tienne sur une ligne (vérifier aussi les autres titres).
+- Ponctuation française : les « : », « ! », « ? », « ; » se retrouvent seuls en début de ligne (ex. l'accroche de l'ouverture). Remplacer l'espace qui les précède par une espace insécable, sur tout le site (accueil et pages légales).
