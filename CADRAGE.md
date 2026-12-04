@@ -1,0 +1,63 @@
+# Note de cadrage - Mes souvenirs d'école
+
+Date : 4 décembre 2026
+Statut : version de travail. Les points « À décider » attendent Ingrid.
+Langue : français. Toujours des tirets simples (-), jamais de tirets cadratins.
+
+---
+
+## 1. Le produit
+
+- **Mes souvenirs d'école** : un livre à remplir au fil de la scolarité, de la petite section aux études. Il garde les mots, les anecdotes, les rituels de rentrée et les photos de classe.
+- Créé par Ingrid à Perpignan, à partir du livre qu'elle remplit pour sa fille.
+- Environ 50 pages, format A4, finition mate.
+- Structure : une page ou une double-page selon les années (maternelle et primaire année par année, collège et études regroupés), des questions à remplir, des pages pour coller les photos.
+- Papier 60 g/m² non couché. Il est fin, mais c'est le seul fournisseur trouvé. On le présente honnêtement : agréable pour écrire, livre léger. On ajoute un conseil pour coller les photos (colle en bâton ou coins photo, pas de colle liquide).
+
+### Les 3 versions
+
+| Version | Prix | Livraison |
+|---|---|---|
+| Livre A4, couverture rigide | 29,90 € | Mondial Relay, en plus |
+| Livre A4, couverture souple | 22,90 € | Mondial Relay, en plus |
+| PDF à imprimer soi-même | 9,90 € | Lien de téléchargement automatique |
+
+### Décisions déjà prises (4 décembre 2026)
+
+- **Personnalisation supprimée** : plus de prénom sur la couverture. À retirer partout (site, FAQ, Stripe).
+- **Pas de stock** : les livres sont fabriqués à la commande. Le délai est annoncé clairement dès la page produit.
+- **PDF automatisé** : une fois le paiement reçu, le client reçoit un e-mail avec un lien de téléchargement personnel. Un ou plusieurs clics, c'est acceptable.
+- **Pas d'opération Noël.**
+
+## 2. Le problème à régler
+
+- Le nom « souvenirs école » est confondu avec un site de photographe scolaire (pas un concurrent).
+- On garde le domaine **souvenirsecole.fr**. On peut créer une marque par-dessus (nom et compte Instagram plus reconnaissables).
+- Le site actuel est fait sur Canva. Il est difficile à référencer et ses aperçus de partage sur les réseaux ne sont pas maîtrisés. Il contient aussi une page oubliée du modèle (« Video Production »).
+
+## 3. Ce qu'on construit
+
+1. **L'univers de marque** : nom éventuel, couleurs, typos, ton, style photo. Inspiration : Instagram jardin.secret.papeterie (captures à fournir par Ingrid).
+2. **Le nouveau site** sur souvenirsecole.fr, hébergé chez IONOS : accueil, aperçu des pages du livre, les 3 versions, FAQ, avis, mentions légales, CGV, confidentialité. Rapide, bien référencé, beaux aperçus de partage (Open Graph).
+3. **La vente** : liens de paiement Stripe (environnement « souvenirs », à connecter), CGV acceptées avant paiement, envoi automatique du PDF (Stripe prévient le serveur, le serveur envoie l'e-mail), e-mail de confirmation pour les livres imprimés avec le délai.
+4. **Instagram et Pinterest** : sur le modèle de Casorí (préparation par Claude, validation par Ingrid, planification Metricool).
+5. **Les visuels** : vidéo d'Ingrid qui remplit son exemplaire, photos du vrai livre, mises en scène (mockups).
+6. **Les avis** : demander à quelques parents qui ont déjà le livre.
+
+## 4. Le calendrier commercial
+
+- Le grand moment, c'est la **rentrée** (mi-août à fin septembre) : les parents cherchent un rituel pour la première rentrée.
+- Second temps : la **fin d'année scolaire** (juin), avec la photo de classe et le bilan de l'année.
+- Comme il n'y a pas de stock, la saison de la rentrée se prépare avec des **précommandes** dès juin-juillet.
+- De décembre à mai : on construit le site, l'univers, les premiers contenus et les avis, pour arriver prêts.
+
+## 5. À décider
+
+- [ ] Nouveau nom de marque, ou seulement une signature visuelle sur « Mes souvenirs d'école » ?
+- [ ] Nom du compte Instagram (et Pinterest).
+- [ ] Délai de fabrication et de livraison à annoncer (à voir avec l'imprimeur).
+- [ ] Formule IONOS (pour vérifier PHP et l'envoi d'e-mails).
+- [ ] Les prix restent-ils les mêmes ? Que coûte la livraison ?
+- [ ] Accès au Stripe « souvenirs » dans le connecteur.
+- [ ] Captures de jardin.secret.papeterie et ce qui plaît dedans.
+- [ ] Liste des parents à qui demander un avis.
