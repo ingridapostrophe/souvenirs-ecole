@@ -106,3 +106,12 @@ Liens de paiement créés avec l'accord d'Ingrid, utilisés par le nouveau site 
 - Piste mixte à étudier : commande groupée pour les précommandes de juin-juillet, envoi direct le reste de l'année.
 - Infos à obtenir avant de décider : nom de l'imprimeur, prix unitaire rigide et souple à l'unité, frais de port à domicile, délai de fabrication et de livraison, colis neutre ou non (facture, logo de l'imprimeur).
 - Si on change : liens Stripe (adresse à domicile, plus de champ Mondial Relay, nouveaux frais de port), CGV, FAQ, textes du site, délai annoncé.
+- Imprimeur : **Lulu** (lulu.com, Royaume-Uni). Prix en hausse depuis : Ingrid réactualise.
+- Tableau Drive « Coûts de revient » (mai 2025, commande groupée d'au moins 10, avant hausse de Lulu) :
+  - rigide : fabrication 11,13 + port 2,20 + taxes 2,00 + emballage 1,20 + URSSAF 3,74 = 20,27 €, reste 9,63 € sur 29,90 € ;
+  - souple : 5,14 + 2,20 + 2,00 + 1,20 + 2,86 = 13,40 €, reste 9,50 € sur 22,90 € ;
+  - PDF : URSSAF 1,24 €, reste 8,66 € sur 9,90 €.
+  - Non comptés : frais Stripe (environ 1,5 % + 0,25 € par paiement, soit 0,40 à 0,80 €), écart d'expédition (4,95 € facturés pour 4,20 € de Mondial Relay).
+- Raisonnement d'Ingrid : environ 10 € par livre, c'est acceptable si tout est automatisé (le livre est déjà créé). Mettre la marge de côté pour acheter plus tard un vrai stock (influenceuses, événements, boutiques, commandes groupées de 10).
+- Pistes à vérifier : Lulu propose une API d'impression à la demande pour passer les commandes automatiquement et livrer le client directement (prix, délais, colis neutre à confirmer). En envoi direct, le client a déjà payé quand la commande part chez Lulu : pas d'avance de frais.
+- Prix : Ingrid juge le marché tendu (60 € pour deux enfants, c'est cher). Idée à étudier plus tard : un prix fratrie.
