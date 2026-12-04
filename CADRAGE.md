@@ -119,3 +119,11 @@ Liens de paiement créés avec l'accord d'Ingrid, utilisés par le nouveau site 
   - **Bouton d'achat direct** : Lulu gère paiement, impression et envoi, et reverse la marge à Ingrid (PayPal, en dollars). Simple, mais paiement chez Lulu (plus Stripe), moins de maîtrise de la marque et des clients.
   - **Lulu Direct** : relie Lulu à Shopify, Wix ou WooCommerce, environ 0,75 $ par commande. Ne fonctionne pas avec notre site HTML + Stripe sans refaire la boutique.
   - **API d'impression** : notre serveur o2switch, prévenu par Stripe après paiement, passe la commande chez Lulu automatiquement. Lulu emballe et expédie, bordereau à la marque d'Ingrid, impression au site le plus proche du client (peut-être en Europe, ce qui éviterait les taxes de douane, à vérifier), TVA européenne gérée par Lulu. Même mécanique que l'envoi du PDF. Piste recommandée.
+
+## 11. Priorités fixées par Ingrid (4 décembre 2026)
+
+Ne pas se précipiter sur les idées. Dans l'ordre :
+
+1. **Le modèle économique**, viable et fonctionnel : prix Lulu actualisés par Ingrid, comparaison « bouton Lulu » (Lulu gère tout) contre « garder la main » (Stripe + commande automatique ou groupée), tarif dégressif pour 2, 3 ou 4 livres.
+2. **Le site** : qu'on le trouve (référencement), qu'il donne toutes les infos et qu'il fonctionne (paiement, livraison, PDF).
+3. **La communication** : Pinterest, Instagram, journal, imprimables, influence.
